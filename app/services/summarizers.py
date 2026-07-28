@@ -96,7 +96,7 @@ def split_long_paragraph_by_sentences(paragraph: str, tokenizer, max_tokens: int
     return chunks
 
 
-def summarize_chunk(text: str, tokenizer, model, max_summary_length: int = 100) -> str:
+def summarize_chunk(text: str, tokenizer, model, max_summary_length: int = 200) -> str:
     """
     Génère le résumé d'un seul chunk de texte à l'aide du modèle chargé.
     """

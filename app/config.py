@@ -6,4 +6,4 @@ class Settings(BaseSettings):
     class Config:
         env_file = ".env"  # quel fichier ?
 
-settings = Settings()  # comment instancier la classe ?
+settings = Settings()  #  instancier la classe ?
